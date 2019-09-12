@@ -1,3 +1,9 @@
+## Visual schema (most up-to-date)
+
+[https://dbdiagram.io/d/5d7aa7d683427516dc0b9bd6](https://dbdiagram.io/d/5d7aa7d683427516dc0b9bd6)
+
+## Attribute notes + pseudo AR relationships
+
 Occupations
 - type (TB, CB, HY)
 - rapids_code

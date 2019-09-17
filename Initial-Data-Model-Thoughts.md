@@ -15,7 +15,7 @@ has_many :industries**
 aliases (column?)
 
 OccupationStandard
-- type (framework, clone, registered)
+- type (framework, clone, registered, guidelines)
 - organization_id
 - creator_id
 - occupation_id

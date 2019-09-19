@@ -11,6 +11,7 @@ Occupations
 - onet_url
 - term_length_min
 - term_length_max
+
 has_many :industries**
 aliases (column?)
 
